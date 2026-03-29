@@ -1,6 +1,7 @@
 # miniguia-estudos-notebooklm
-miniguia de estudos
-[Link do Notebook] (https://notebooklm.google.com/notebook/68766d45-dd5f-4651-a9ee-36ef6870754e)
+miniguia de estudos.
+
+[Link do Notebook](https://notebooklm.google.com/notebook/68766d45-dd5f-4651-a9ee-36ef6870754e)
 
 🧠 Segundo Cérebro Matemático: A Síntese Euler-Turing
 Este repositório documenta a criação de um ecossistema de aprendizado no NotebookLM, focado na integração entre a fundamentação didática de Leonhard Euler e o rigor algorítmico de Alan Turing. O objetivo é construir uma base sólida em matemática, desde os princípios elementares até a teoria da computação.
